@@ -1,0 +1,52 @@
+#keys {
+    width: 500px;
+    height: 600px;
+}
+
+button {
+    width: 100px;
+    height: 100px;
+    border: none;
+    background-color: hsl(0, 0%, 30%);
+    border-radius: 50px;
+    color: white;
+    font-size: 3rem;
+}
+
+button:hover {
+    background-color: hsl(0, 0%, 40%);
+}
+
+button:active {
+    background-color: hsl(0, 0%, 50%)
+}
+
+.operator-btn {
+    background-color: rgb(220, 162, 56);
+}
+
+.operator-btn:hover {
+    background-color: rgb(221, 171, 90);
+}
+
+.operator-btn:active {
+    background-color: rgb(228, 185, 104);
+}
+
+#Display {
+    width: 400px;
+    height: 5rem;
+    background-color: hsl(0, 0%, 30%);
+    border: none;
+    margin-bottom: 15px;
+    font-size: 3rem;
+    color: white;
+}
+
+#fakebody {
+    width: 450px;
+    height: 600px;
+    background-color: hsl(0, 0%, 15%);
+    padding-left: 40px;
+    padding-top: 30px;
+}
